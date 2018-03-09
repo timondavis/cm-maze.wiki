@@ -8,3 +8,4 @@
 
 #0.2.1
   * Revised signature of NodeLocation.encodePositionArray so that # of dimensions need not be defined
+  * Fixed bug where randomizer never, ever returned maximum value
